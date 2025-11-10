@@ -1,7 +1,13 @@
 .footer {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  padding: 1.5rem;
   text-align: center;
-  padding: 15px;
-  background: rgba(255, 255, 255, 0.1);
-  color: #eee;
-  margin-top: 50px;
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.1);
+  margin-top: auto;
+}
+
+.footer p {
+  color: #666;
+  font-size: 0.95rem;
 }

@@ -1,8 +1,8 @@
 import { initializeApp } from "firebase/app";
-import { getAuth } from "firebase/auth";       // ✅ For authentication
-import { getAnalytics } from "firebase/analytics"; // ✅ For analytics (optional)
+import { getAuth } from "firebase/auth";
+import { getAnalytics } from "firebase/analytics";
 
-// 🔥 Your Firebase project config
+// Firebase configuration
 const firebaseConfig = {
   apiKey: "AIzaSyBuUXdOiy_Rg2M4YEtYpj4aG_iyM7l1f7E",
   authDomain: "my-first-project-feb54.firebaseapp.com",
@@ -14,11 +14,11 @@ const firebaseConfig = {
   measurementId: "G-851VP62TBG"
 };
 
-// ✅ Initialize Firebase
+// Initialize Firebase
 const app = initializeApp(firebaseConfig);
 
-// ✅ Initialize Firebase Authentication
+// Initialize Firebase Authentication
 export const auth = getAuth(app);
 
-// ✅ (Optional) Initialize Analytics
+// Initialize Analytics (optional)
 export const analytics = getAnalytics(app);
